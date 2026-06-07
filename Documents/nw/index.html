@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Nilaya Foundation - A Unit of Prahlad Vidyarthi Welfare Association. Helping economically weaker, deserving students achieve educational goals.">
+    <meta name="keywords"
+        content="Nilaya Foundation, Prahlad Vidyarthi Nilaya, Scholarship 2025, Education NGO Dharwad, Dharwad Hostel">
+    <title>Nilaya Foundation | Sense of Gratitude and Beyond</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/2991/2991148.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS.js CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Swiper.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <img src="photos/logo/logo.jpeg" alt="Nilaya Foundation">
+            </div>
+            <div class="loader-line"></div>
+            <p class="loader-text">Empowering Dreams Through Education</p>
+        </div>
+    </div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scrollProgress"></div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- 1. Sticky Navbar -->
+    <header class="navbar" id="navbar" role="banner">
+        <div class="container nav-container">
+            <a href="#" class="logo" aria-label="Nilaya Foundation Home">
+                <img src="photos/logo/logo.jpeg" alt="Nilaya Foundation" class="logo-img">
+                <span class="logo-text">Nilaya<br><span>Foundation</span></span>
+            </a>
+
+            <nav class="nav-links" role="navigation" aria-label="Main Navigation">
+                <a href="#hero" class="active">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#announcements">Announcements</a>
+                <a href="#scholarships">Projects</a>
+                <a href="#apply-section">Apply Guide</a>
+                <a href="#impact">Achievements</a>
+                <a href="#events">Events</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#hero" class="mobile-link">Home</a>
+            <a href="#about" class="mobile-link">About Us</a>
+            <a href="#announcements" class="mobile-link">Announcements</a>
+            <a href="#scholarships" class="mobile-link">Projects</a>
+            <a href="#apply-section" class="mobile-link">Apply Guide</a>
+            <a href="#impact" class="mobile-link">Achievements</a>
+            <a href="#events" class="mobile-link">Events</a>
+            <a href="#gallery" class="mobile-link">Gallery</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section class="hero" id="hero">
+        <!-- Hero Slideshow -->
+        <div class="hero-slideshow" id="heroSlideshow">
+            <!-- Images will be injected here via JS -->
+        </div>
+
+        <div class="hero-overlay"></div>
+
+        <!-- Floating Particles -->
+        <div class="hero-particles">
+            <div class="particle p-1"></div>
+            <div class="particle p-2"></div>
+            <div class="particle p-3"></div>
+        </div>
+
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="subtitle" data-aos="fade-down" data-aos-delay="200"
+                    style="color: var(--accent-orange); font-weight: 700; letter-spacing: 0.15em;">Sense of Gratitude
+                    and Beyond</span>
+                <h1 class="hero-title" data-aos="fade-up" data-aos-delay="400">Empowering Deserving Students Since 2003
+                </h1>
+                <p class="hero-desc" data-aos="fade-up" data-aos-delay="600">Started by alumni of Prahlada Vidyarthi
+                    Nilaya (PVN), we are dedicated to helping economically weaker, bright students achieve their
+                    educational goals through financial aid and mentorship.</p>
+                <div class="hero-actions" data-aos="fade-up" data-aos-delay="800">
+                    <a href="#announcements" class="btn btn-primary btn-large">Announcements 2026</a>
+                    <a href="#about" class="btn btn-outline btn-large">Our Heritage</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Floating Scroll Down Indicator -->
+        <div class="scroll-down-indicator">
+            <a href="#intro" aria-label="Scroll down">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Foundation Introduction Section -->
+    <section class="intro-section section-padding" id="intro">
+        <div class="container">
+            <div class="intro-grid">
+                <div class="intro-visual" data-aos="fade-right">
+                    <div class="intro-image-container">
+                        <img src="photos/logo/logo.jpeg" alt="Nilaya Foundation Heritage" class="intro-logo-watermark">
+                        <div class="intro-card-floating">
+                            <span class="floating-number">23+</span>
+                            <span class="floating-label">Years of Service</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="intro-text-content" data-aos="fade-left">
+                    <span class="subtitle text-orange">Welcome to Nilaya Foundation</span>
+                    <h2 class="section-title text-left">A Unit of Prahlad Vidyarthi Welfare Association</h2>
+                    <p class="lead-text">Established in 2003, Nilaya Foundation is driven by a deep sense of gratitude
+                        and a commitment to pay it forward.</p>
+                    <p>Founded by the distinguished alumni of **Prahlada Vidyarthi Nilaya (PVN)** in Dharwad, we stand
+                        as a beacon of hope for brilliant, hardworking students from economically underprivileged
+                        backgrounds. Our core mission is to make quality higher education accessible by eliminating
+                        financial barriers and providing lifelong mentorship.</p>
+                    <p>We believe that education is the single most powerful tool for social mobility. By supporting
+                        meritorious students, we are not just funding degrees—we are nurturing the future leaders,
+                        educators, and innovators of our community.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content" data-aos="fade-right">
+                    <div class="section-header text-left">
+                        <span class="subtitle">Our Foundation</span>
+                        <h2 class="section-title">Empowering the Next Generation of Leaders</h2>
+                    </div>
+                    <p class="lead-text">Nilaya Foundation is more than just a scholarship program; it's a dedicated
+                        ecosystem for student empowerment and community transformation.</p>
+                    <p>Founded in 2003 by alumni who were once beneficiaries themselves, our foundation understands the
+                        unique challenges faced by bright students from underprivileged backgrounds. We bridge the gap
+                        between potential and opportunity through comprehensive financial aid and holistic mentorship.
+                    </p>
+
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <span class="h-number">20+</span>
+                            <span class="h-label">Years of Service</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="h-number">1000+</span>
+                            <span class="h-label">Students Supported</span>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="h-number">100%</span>
+                            <span class="h-label">Integrity & Trust</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-cards" data-aos="fade-left">
+                    <div class="vision-mission-grid">
+                        <div class="about-card mission-card">
+                            <div class="card-icon"><i class="fa-solid fa-bullseye"></i></div>
+                            <h3>Our Mission</h3>
+                            <p id="about-mission">Loading...</p>
+                        </div>
+                        <div class="about-card vision-card">
+                            <div class="card-icon"><i class="fa-solid fa-eye"></i></div>
+                            <h3>Our Vision</h3>
+                            <p id="about-vision">Loading...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Core Values -->
+            <div class="values-grid" id="about-values">
+                <!-- Values rendered via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Scholarship Announcement Section -->
+    <section class="announcements section-padding" id="announcements">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="subtitle text-orange">Official Announcements</span>
+                <h2 class="section-title">Nilaya Scholarship Program 2026</h2>
+                <p class="section-desc">We are officially accepting applications for the 2026 academic year. Review the
+                    eligibility requirements, key timeline milestones, and documents needed before applying.</p>
+            </div>
+
+            <div class="announcements-grid">
+                <!-- Eligibility Criteria Card -->
+                <div class="announcement-card eligibility-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-badge bg-emerald-light"><i class="fa-solid fa-graduation-cap"></i> Eligibility
+                        Criteria</div>
+                    <h3>Who Can Apply?</h3>
+                    <ul class="announcement-list">
+                        <li><i class="fa-solid fa-circle-check text-emerald"></i> Meritorious students entering
+                            professional or undergraduate degrees.</li>
+                        <li><i class="fa-solid fa-circle-check text-emerald"></i> Combined family income must be under
+                            ₹2,50,000 per annum.</li>
+                        <li><i class="fa-solid fa-circle-check text-emerald"></i> Minimum score of 80% or equivalent
+                            CGPA in previous qualifying exams.</li>
+                        <li><i class="fa-solid fa-circle-check text-emerald"></i> Special priority given to orphans,
+                            single-parent children, and disabled candidates.</li>
+                    </ul>
+                </div>
+
+                <!-- Key Dates / Timeline Card -->
+                <div class="announcement-card timeline-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-badge bg-blue-light"><i class="fa-solid fa-calendar-days"></i> Important Dates
+                    </div>
+                    <h3>Key Timeline</h3>
+                    <div class="timeline-items">
+                        <div class="t-item">
+                            <span class="t-date">May 15, 2026</span>
+                            <span class="t-event">Applications Open (Online Portal)</span>
+                        </div>
+                        <div class="t-item highlight-item">
+                            <span class="t-date">July 31, 2026</span>
+                            <span class="t-event">Application Submission Deadline</span>
+                        </div>
+                        <div class="t-item">
+                            <span class="t-date">August 2026</span>
+                            <span class="t-event">Interview & Document Verification</span>
+                        </div>
+                        <div class="t-item">
+                            <span class="t-date">September 2026</span>
+                            <span class="t-event">Final Selection & Fund Disbursement</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Required Documents Card -->
+                <div class="announcement-card docs-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-badge bg-orange-light"><i class="fa-solid fa-file-invoice"></i> Requirements</div>
+                    <h3>Documents Needed</h3>
+                    <ul class="announcement-list">
+                        <li><i class="fa-solid fa-circle-check text-orange"></i> Passport size photograph & Aadhaar
+                            Card.</li>
+                        <li><i class="fa-solid fa-circle-check text-orange"></i> Income Certificate issued by Tahsildar
+                            / competent authority.</li>
+                        <li><i class="fa-solid fa-circle-check text-orange"></i> Previous academic Marksheets (PUC /
+                            Class 12 / Degree).</li>
+                        <li><i class="fa-solid fa-circle-check text-orange"></i> Fee receipt or Admission confirmation
+                            letter from current college.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Projects Section -->
+    <section class="scholarships section-padding bg-light" id="scholarships">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Our Initiatives</span>
+                <h2 class="section-title">Nilaya Foundation Projects</h2>
+                <p class="section-desc">Dedicated to helping deserving students achieve their goals through financial
+                    help, mentoring, and continued career guidance.</p>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="filters-container text-center" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">All Initiatives</button>
+                <button class="filter-btn" data-filter="general">General Scholarship</button>
+                <button class="filter-btn" data-filter="special">Adoption Program</button>
+                <button class="filter-btn" data-filter="social">Social Welfare</button>
+            </div>
+
+            <!-- Dynamic Container -->
+            <div class="cards-grid" id="scholarships-container">
+                <!-- Project cards rendered via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Apply for Scholarship Section -->
+    <section class="cta-section section-padding" id="apply-section">
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <span class="subtitle text-orange">Start Your Application</span>
+                <h2 class="cta-title">Apply for Nilaya Scholarship 2026</h2>
+                <p class="cta-desc">Follow these three simple steps to submit your scholarship application. Make sure
+                    you have your scanned documents ready before starting.</p>
+
+                <!-- 3-Step Guide Roadmap -->
+                <div class="roadmap-grid">
+                    <div class="step-card" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="step-num">1</div>
+                        <h4>Register & Login</h4>
+                        <p>Access the portal and register a new student account using your email and mobile number, then
+                            login.</p>
+                    </div>
+                    <div class="step-card" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="step-num">2</div>
+                        <h4>Complete Profile</h4>
+                        <p>Fill out your academic marks, personal biography, family income information, and upload
+                            necessary certificates.</p>
+                    </div>
+                    <div class="step-card" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="step-num">3</div>
+                        <h4>Submit Form</h4>
+                        <p>Double-check all inputted details in the review screen and submit your form. You can track
+                            status live anytime!</p>
+                    </div>
+                </div>
+
+                <div class="cta-actions">
+                    <a href="http://localhost:4200" class="btn btn-cta" target="_blank" rel="noopener noreferrer">Apply
+                        for Scholarship 2026 <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Achievements Section -->
+    <section class="impact" id="impact">
+        <div class="impact-overlay"></div>
+        <div class="container impact-container" data-aos="fade-up">
+            <div class="stat-item">
+                <i class="fa-solid fa-hand-holding-dollar stat-icon"></i>
+                <div class="stat-number" data-target="350">0</div>
+                <div class="stat-label">Active Donors</div>
+            </div>
+            <div class="stat-item">
+                <i class="fa-solid fa-child-reaching stat-icon"></i>
+                <div class="stat-number" data-target="30">0</div>
+                <div class="stat-label">Adopted Students</div>
+            </div>
+            <div class="stat-item">
+                <i class="fa-solid fa-graduation-cap stat-icon"></i>
+                <div class="stat-number" data-target="500">0</div>
+                <div class="stat-label">Target Scholars</div>
+            </div>
+            <div class="stat-item">
+                <i class="fa-solid fa-indian-rupee-sign stat-icon"></i>
+                <div class="stat-number" data-target="4">0</div>
+                <div class="stat-label">Million (INR) Disbursed</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Success Stories -->
+    <section class="stories section-padding" id="stories">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Our Impact</span>
+                <h2 class="section-title">Voices of Nilaya</h2>
+                <p class="section-desc">Over three generations of alumni have walked through the doors of Nilaya,
+                    excelling in several professions across the globe.</p>
+            </div>
+
+            <div class="swiper story-carousel" data-aos="fade-up" data-aos-delay="200">
+                <div class="swiper-wrapper" id="testimonials-container">
+                    <!-- Testimonials rendered via JS -->
+                </div>
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Events Section -->
+    <section class="events section-padding bg-light" id="events">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Engagement</span>
+                <h2 class="section-title">Recent Foundation Activities</h2>
+            </div>
+
+            <div class="events-list" id="events-container">
+                <!-- Events rendered via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Gallery Section -->
+    <section class="gallery section-padding" id="gallery">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Visual Journey</span>
+                <h2 class="section-title">Foundation Gallery</h2>
+            </div>
+
+            <div class="gallery-grid" id="gallery-container">
+                <!-- Gallery images rendered via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Contact Section -->
+    <section class="contact section-padding" id="contact" data-aos="fade-up">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">Get in Touch</span>
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-desc">A Unit of Prahlad Vidyarthi Welfare Association (Regd). Reach out to us for any
+                    queries.</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Head Office</h4>
+                            <p id="contact-address">Loading...</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Contact Persons</h4>
+                            <p id="contact-phones">Loading...</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon"><i class="fa-solid fa-building-columns"></i></div>
+                        <div>
+                            <h4>Bank Details</h4>
+                            <p id="contact-bank">Loading...</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Modal -->
+    <div class="modal-overlay" id="eventModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal" aria-label="Close modal"><i
+                    class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header">
+                <span class="modal-badge" id="modalType">Category</span>
+                <h3 id="modalTitle">Event Title</h3>
+                <div class="modal-meta">
+                    <span><i class="fa-regular fa-calendar"></i> <span id="modalDate">Date</span></span>
+                    <span><i class="fa-regular fa-clock"></i> <span id="modalTime">Time</span></span>
+                    <span><i class="fa-solid fa-location-dot"></i> <span id="modalLocation">Location</span></span>
+                </div>
+            </div>
+            <div class="modal-body">
+                <p id="modalDesc">Description</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 10. Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col about-col">
+                    <a href="#" class="logo footer-logo">
+                        <img src="photos/logo/logo.jpeg" alt="Nilaya Foundation" class="logo-img">
+                        <span class="logo-text">Nilaya<br><span>Foundation</span></span>
+                    </a>
+                    <p>Dedicated to helping economically weaker, deserving students achieve their educational goals
+                        since 2003.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#scholarships">Our Projects</a></li>
+                        <li><a href="#impact">Achievements</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Regional Centers</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Dharwad Center</a></li>
+                        <li><a href="#">Bangalore Hub</a></li>
+                        <li><a href="#">Vijayapur Region</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Connect</h4>
+                    <p>Stay updated with our latest activities.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> Nilaya Foundation. A Unit of PVWA.</p>
+                <p>Designed for Education & Social Impact.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <div class="lightbox-overlay" id="lightboxOverlay"></div>
+        <button class="lightbox-close" id="closeLightbox"><i class="fa-solid fa-xmark"></i></button>
+        <button class="lightbox-nav prev" id="prevLightbox"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="lightbox-nav next" id="nextLightbox"><i class="fa-solid fa-chevron-right"></i></button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

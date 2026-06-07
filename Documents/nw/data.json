@@ -1,0 +1,124 @@
+{
+  "heroImages": [
+    "photos/1.jpeg",
+    "photos/2.jpeg",
+    "photos/3.jpeg",
+    "photos/4.jpeg",
+    "photos/5.jpeg",
+    "photos/6.jpeg",
+    "photos/7.jpeg"
+  ],
+  "about": {
+    "mission": "To identify and empower meritorious students from economically challenged backgrounds by providing financial aid, mentorship, and a platform to achieve their professional dreams.",
+    "vision": "A world where financial status is no longer a barrier to quality education, and every deserving student has the opportunity to lead and contribute to society.",
+    "values": [
+      {
+        "title": "Educational Equity",
+        "desc": "Ensuring every bright mind has access to the resources they need to thrive.",
+        "icon": "fa-book-open-reader"
+      },
+      {
+        "title": "Mentorship",
+        "desc": "Guiding students beyond academics to build character and career resilience.",
+        "icon": "fa-user-tie"
+      },
+      {
+        "title": "Community Focus",
+        "desc": "Building a support network of alumni and donors dedicated to giving back.",
+        "icon": "fa-people-group"
+      }
+    ]
+  },
+  "scholarships": [
+    {
+      "id": 1,
+      "category": "general",
+      "title": "Educational Scholarship",
+      "desc": "Financial assistance for underprivileged and meritorious students to pursue their academic goals.",
+      "icon": "fa-user-graduate",
+      "features": ["Financial Support", "Merit-Based Selection", "Career Guidance"],
+      "featured": false,
+      "link": "#"
+    },
+    {
+      "id": 2,
+      "category": "special",
+      "title": "Adoption Program",
+      "desc": "Identifying and nurturing students in a 'super special category' through full adoption and support.",
+      "icon": "fa-hands-holding-child",
+      "features": ["Full Education Coverage", "Personal Mentorship", "Holistic Development"],
+      "featured": true,
+      "link": "#"
+    },
+    {
+      "id": 3,
+      "category": "social",
+      "title": "Akshaya Patre",
+      "desc": "A free meal program for needy students, currently active in PVN, Dharwad, with expansion plans.",
+      "icon": "fa-bowl-food",
+      "features": ["Nutritional Support", "PVN Dharwad Facility", "Scaling to Other Hostels"],
+      "featured": false,
+      "link": "#"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "text": "The Nilaya Foundation has been a blessed shelter for hundreds of underprivileged students, providing more than just financial aid.",
+      "author": "Foundation Alumni",
+      "role": "Class of 2005",
+      "icon": "fa-user-graduate",
+      "bgClass": "bg-blue"
+    },
+    {
+      "id": 2,
+      "text": "The noble service rendered by Prahlad Vidyarthi Nilaya has been a leading light for students spanning over three generations.",
+      "author": "PVN Resident",
+      "role": "Dharwad Hub",
+      "icon": "fa-lightbulb",
+      "bgClass": "bg-emerald"
+    },
+    {
+      "id": 3,
+      "text": "Nilaya is exactly what we strive to give promising, needy students so that they come out successful in their pursuits.",
+      "author": "Foundation Trustee",
+      "role": "Board Member",
+      "icon": "fa-house-chimney",
+      "bgClass": "bg-gold"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "date": { "day": "14", "month": "Dec" },
+      "title": "Scholarship Distribution Ceremony",
+      "time": "10:30 AM",
+      "location": "Prahlad Vidyarthi Nilaya, Dharwad",
+      "type": "In-Person",
+      "icon": "fa-award",
+      "shortDesc": "Annual distribution ceremony held for the 2023-24 cohort at the historic PVN Dharwad.",
+      "image": "photos/1.jpeg",
+      "fullDesc": "The ceremony was graced by Shri Suresh Kulkarni and Shri Samyadhan Chittapur. Scholarships were distributed to meritorious students from economically weaker backgrounds, continuing the legacy of Shri Shri Vishweshateertha Swamiji."
+    }
+  ],
+  "gallery": [
+    { "id": 1, "src": "photos/1.jpeg", "alt": "Scholarship Distribution Ceremony", "span": "gallery-featured" },
+    { "id": 2, "src": "photos/2.jpeg", "alt": "Student Mentorship Session", "span": "" },
+    { "id": 3, "src": "photos/3.jpeg", "alt": "Foundation Annual Meet", "span": "" },
+    { "id": 4, "src": "photos/4.jpeg", "alt": "PVN Heritage Building", "span": "" },
+    { "id": 5, "src": "photos/5.jpeg", "alt": "Community Outreach", "span": "" }
+  ],
+  "stats": [
+    { "label": "Donors (2024)", "value": "350", "target": "350" },
+    { "label": "Students Adopted", "value": "30", "target": "30" },
+    { "label": "Annual Funding", "value": "₹3.8M", "target": "4" },
+    { "label": "Students Aimed", "value": "500", "target": "500" }
+  ],
+  "contact": {
+    "address": "#1077, 'Shri Ram', 4th Cross, 9th Main, Srinivas Nagar, BSK 1st Stage, Bangalore - 560050",
+    "email": "mahesh.deshpande@gmail.com",
+    "phone_bangalore": "+91 98459 68032 (Anandateerth Guttal)",
+    "phone_dharwad": "+91 94480 49909 (Ranganath Yadwad)",
+    "bank_info": "Canara Bank, SB Account, IFSC: CNRB0001146"
+  }
+}
